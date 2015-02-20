@@ -10,6 +10,7 @@ Tools and workflows required for implementation of OpenSWATH within GalaxyP will
 Done.
 
 ######AB Sciex library to convert .wiff files to mzml
+######msconvert
 - Need to convert wiff and wiff.scan files to mzml, mzxml  or MGF format.
 - msconvert can do this but needs AB Sciex libraries. Can we have a msconvert_wiff tool to make this possible?
 - Tool will be tested by Sarah and Pratik with .wiff files
